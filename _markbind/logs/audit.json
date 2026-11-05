@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": false,
+        "amount": 5
+    },
+    "auditLog": "_markbind/logs/audit.json",
+    "files": [
+        {
+            "date": 1793858396671,
+            "name": "_markbind/logs/markbind-2026-11-05.log",
+            "hash": "1b252b2c3503d4208f4da9a3c34c4a6ff22abd3ef96b489e3a05fefa89df8efe"
+        }
+    ],
+    "hashType": "sha256"
+}

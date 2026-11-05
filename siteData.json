@@ -33,7 +33,7 @@
       "src": "admin/callForApplications.md",
       "title": "CS3281&2 Call for Applications",
       "headings": {
-        "cs3281-and-amp-2-ay2025-26-semester-ii": "CS3281&amp;2 - AY2025/26, Semester II",
+        "cs3281-and-amp-2-software-engineering-for-evolving-production-systems-i-and-amp-ii-ay2026-27-semester-2": "CS3281&amp;2 - Software Engineering for Evolving Production Systems I &amp; II (AY2026/27, Semester 2)",
         "structure": "Structure",
         "workload": "Workload",
         "assessment": "Assessment",
@@ -49,7 +49,7 @@
       "src": "admin/code-sprint.md",
       "title": "CS3281 Code Sprint",
       "headings": {
-        "nus-oss-code-sprint-2026": "NUS-OSS Code Sprint 2026",
+        "nus-oss-code-sprint-2027": "NUS-OSS Code Sprint 2027",
         "catcher": "CATcher",
         "markbind": "MarkBind",
         "xu-shuyao-tim-siu": "Xu Shuyao@Tim-Siu",
@@ -107,12 +107,19 @@
     },
     {
       "src": "index.md",
-      "title": "CS3281 Schedule",
+      "title": "CS3281&2 Call for Applications",
       "headings": {
-        "cs3281-schedule": "CS3281 Schedule",
-        "week-1-12th-jan": "Week 1 [12th Jan]"
+        "cs3281-and-amp-2-software-engineering-for-evolving-production-systems-i-and-amp-ii-ay2026-27-semester-2": "CS3281&amp;2 - Software Engineering for Evolving Production Systems I &amp; II (AY2026/27, Semester 2)",
+        "structure": "Structure",
+        "workload": "Workload",
+        "assessment": "Assessment",
+        "enrollment": "Enrollment",
+        "selection": "Selection",
+        "faq": "FAQ",
+        "have-a-question": "Have a Question?"
       },
-      "headingKeywords": {}
+      "headingKeywords": {},
+      "frontmatterKeywords": "Structure, Workload, Enrollment, Assessment, FAQ"
     },
     {
       "src": "schedule/index-cs3281.md",

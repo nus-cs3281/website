@@ -1,0 +1,65 @@
+2026-11-05T05:59:57.094Z - [32minfo[39m: Website generation (lazy) started at 13:59:57
+2026-11-05T05:59:57.143Z - [33mwarn[39m: ENOENT: no such file or directory, open '/Users/damithch/Repos/nus-cs3281/cs3281-website/node_modules/.cache/gh-pages/https!github.com!nus-cs3281!website.git/_markbind/variables.md'
+2026-11-05T05:59:57.153Z - [32minfo[39m: Building assets...
+2026-11-05T05:59:57.276Z - [32minfo[39m: Assets built
+2026-11-05T05:59:57.276Z - [32minfo[39m: Generating landing page...
+2026-11-05T05:59:57.337Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-11-05T05:59:57.356Z - [32minfo[39m: Landing page built, other pages will be built as you navigate to them!
+2026-11-05T05:59:57.431Z - [32minfo[39m: Site data built
+2026-11-05T05:59:57.431Z - [32minfo[39m: Website generation (lazy) complete! Total build time: 0.403s
+2026-11-05T05:59:57.441Z - [32minfo[39m: Serving "/Users/damithch/Repos/nus-cs3281/cs3281-website/_site" at http://127.0.0.1:8080
+2026-11-05T05:59:57.441Z - [32minfo[39m: Press CTRL+C to stop ...
+2026-11-05T06:00:52.268Z - [32minfo[39m: [14:00:52] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-11-05T06:00:52.271Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-11-05T06:00:52.273Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-11-05T06:00:52.273Z - [32minfo[39m: 1. index
+2026-11-05T06:00:53.280Z - [32minfo[39m: Rebuilding 1 pages
+2026-11-05T06:00:53.365Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-11-05T06:00:53.373Z - [32minfo[39m: Site data built
+2026-11-05T06:00:53.374Z - [32minfo[39m: Pages rebuilt
+2026-11-05T06:00:53.374Z - [32minfo[39m: Website regeneration complete! Total build time: 0.095s
+2026-11-05T06:02:54.946Z - [32minfo[39m: [14:02:54] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-11-05T06:02:54.950Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-11-05T06:02:54.952Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-11-05T06:02:54.952Z - [32minfo[39m: 1. index
+2026-11-05T06:02:54.953Z - [32minfo[39m: [14:02:54] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/_markbind/variables.md
+2026-11-05T06:02:54.954Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-11-05T06:02:54.954Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-11-05T06:02:54.955Z - [32minfo[39m: 1. index
+2026-11-05T06:02:55.956Z - [33mwarn[39m: ENOENT: no such file or directory, open '/Users/damithch/Repos/nus-cs3281/cs3281-website/node_modules/.cache/gh-pages/https!github.com!nus-cs3281!website.git/_markbind/variables.md'
+2026-11-05T06:02:55.982Z - [33mwarn[39m: Rebuilding all pages as variables file was changed, or the --force-reload flag was set
+2026-11-05T06:02:55.982Z - [32minfo[39m: Rebuilding 1 pages
+2026-11-05T06:02:56.006Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-11-05T06:02:56.013Z - [32minfo[39m: Site data built
+2026-11-05T06:02:56.013Z - [32minfo[39m: Pages rebuilt
+2026-11-05T06:02:56.013Z - [32minfo[39m: Website regeneration complete! Total build time: 0.059s
+2026-11-05T06:03:26.307Z - [32minfo[39m: [14:03:26] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-11-05T06:03:26.308Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-11-05T06:03:26.309Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-11-05T06:03:26.310Z - [32minfo[39m: 1. index
+2026-11-05T06:03:27.314Z - [32minfo[39m: Rebuilding 1 pages
+2026-11-05T06:03:27.351Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-11-05T06:03:27.358Z - [32minfo[39m: Site data built
+2026-11-05T06:03:27.358Z - [32minfo[39m: Pages rebuilt
+2026-11-05T06:03:27.358Z - [32minfo[39m: Website regeneration complete! Total build time: 0.047s
+2026-11-05T06:03:50.714Z - [32minfo[39m: [14:03:50] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-11-05T06:03:50.715Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-11-05T06:03:50.716Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-11-05T06:03:50.716Z - [32minfo[39m: 1. index
+2026-11-05T06:03:51.724Z - [32minfo[39m: Rebuilding 1 pages
+2026-11-05T06:03:51.764Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-11-05T06:03:51.772Z - [32minfo[39m: Site data built
+2026-11-05T06:03:51.772Z - [32minfo[39m: Pages rebuilt
+2026-11-05T06:03:51.772Z - [32minfo[39m: Website regeneration complete! Total build time: 0.05s
+2026-11-05T06:06:28.367Z - [32minfo[39m: [14:06:28] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-11-05T06:06:28.372Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-11-05T06:06:28.372Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-11-05T06:06:28.372Z - [32minfo[39m: 1. index
+2026-11-05T06:06:29.391Z - [32minfo[39m: Rebuilding 1 pages
+2026-11-05T06:06:29.443Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-11-05T06:06:29.450Z - [32minfo[39m: Site data built
+2026-11-05T06:06:29.450Z - [32minfo[39m: Pages rebuilt
+2026-11-05T06:06:29.450Z - [32minfo[39m: Website regeneration complete! Total build time: 0.076s
+2026-11-05T06:08:01.790Z - [32minfo[39m: Website generation started at 14:08:01
+2026-11-05T06:08:01.841Z - [33mwarn[39m: ENOENT: no such file or directory, open '/Users/damithch/Repos/nus-cs3281/cs3281-website/node_modules/.cache/gh-pages/https!github.com!nus-cs3281!website.git/_markbind/variables.md'
+2026-11-05T06:08:01.851Z - [32minfo[39m: Building assets...
