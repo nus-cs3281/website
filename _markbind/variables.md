@@ -1,5 +1,5 @@
-<variable name="year">2026</variable>
-<variable name="AY">25/26</variable>
+<variable name="year">2027</variable>
+<variable name="AY">26/27</variable>
 <variable name="is_pre_sem"></variable>
 <variable name="cs3281_time">MON 1200-1400</variable>
 <variable name="cs3281_venue">COM1-02-12</variable>

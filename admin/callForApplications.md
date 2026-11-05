@@ -5,9 +5,14 @@ pageNav: 2
 head: head.md
 </frontmatter>
 
-# CS3281&2 - AY20{{ AY }}, Semester II
+# CS3281&2 - Software Engineering for Evolving Production Systems I & II --(AY20{{ AY }}, Semester 2)--
 
-CS3281 and CS3282 (Officially known as _Thematic Systems Project I & II_ for legacy reasons, a more apt name would be **_Software Engineering in Live Projects_**) aim to build up your ability to work with software systems currently in-use, to build up your SE capabilities towards levels expected from engineers **working at high-end software companies**. Special emphasis will be placed on maintainability, efficiency, scalability, and reliability. You will work under the guidance of [mentors]({{ baseUrl }}/admin/mentors.html) some of whom are currently working in the industry. Both courses involve **working in OSS projects** that are currently being used by others.
+CS3281 and CS3282  (**previously known as _Thematic Systems Project I & II_**) aim to build up your ability to work with software systems currently in-use, to build up your SE capabilities towards levels expected from engineers **working at high-end software companies**. Special emphasis will be placed on maintainability, efficiency, scalability, and reliability. You will work under the guidance of [mentors]({{ baseUrl }}/admin/mentors.html) some of whom are currently working in the industry. Both courses involve **working in OSS projects** that are currently being used by others.
+
+<box type="warning">
+
+  The information in the remainder of this page is from the previous year. We'll update it in due course. Some minor changes are expected but the principles remain the same.
+</box>
 
 These two courses are **offered in Semester 2 only**.
 
