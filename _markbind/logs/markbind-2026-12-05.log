@@ -200,3 +200,31 @@
 2026-12-04T17:17:56.223Z - [32minfo[39m: Website regeneration complete! Total build time: 0.046s
 2026-12-04T17:18:33.405Z - [32minfo[39m: Website generation started at 01:18:33
 2026-12-04T17:18:33.461Z - [32minfo[39m: Building assets...
+2026-12-04T17:18:33.498Z - [32minfo[39m: Assets built
+2026-12-04T17:18:33.498Z - [32minfo[39m: Generating pages...
+2026-12-04T17:18:33.597Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/README.md
+2026-12-04T17:18:33.611Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T17:18:33.616Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/attendees-fragment.md
+2026-12-04T17:18:33.619Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/attendees.md
+2026-12-04T17:18:33.655Z - [31merror[39m: No such segment '#plan-for-second-half' in file: /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3281.md
+Missing reference in /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3282-old-fragment.md
+2026-12-04T17:18:33.659Z - [31merror[39m: No such segment '#create-beginner-issues' in file: /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3281.md
+Missing reference in /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3282-old-fragment.md
+2026-12-04T17:18:33.696Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3282.md
+2026-12-04T17:18:33.698Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3281.md
+2026-12-04T17:18:33.700Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T17:18:33.704Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3282-old-fragment.md
+2026-12-04T17:18:33.756Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/mentors.md
+2026-12-04T17:18:33.760Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/cs3281.md
+2026-12-04T17:18:33.763Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/code-sprint.md
+2026-12-04T17:18:33.765Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/cs3282.md
+2026-12-04T17:18:33.770Z - [33mwarn[39m: You might have an invalid hash for intra-link! Ignore this warning if it was intended.'
+  /website/admin/cs3282.html#lightning-talks' found in file '/Users/damithch/Repos/nus-cs3281/cs3281-website/admin/cs3281.md'
+2026-12-04T17:18:33.770Z - [32minfo[39m: Pages built
+2026-12-04T17:18:33.801Z - [32minfo[39m: Site data built
+2026-12-04T17:18:33.801Z - [32minfo[39m: Website generation complete! Total build time: 0.438s
+2026-12-04T17:18:33.801Z - [32minfo[39m: Build success!
+2026-12-04T17:18:42.269Z - [32minfo[39m: GitHub Actions deployment initiated. Check status at: https://github.com/nus-cs3281/website/actions
+2026-12-04T17:18:42.269Z - [32minfo[39m: The website will be deployed at: https://nus-cs3281.github.io/website
+2026-12-04T17:33:06.860Z - [32minfo[39m: Website generation started at 01:33:06
+2026-12-04T17:33:06.916Z - [32minfo[39m: Building assets...
