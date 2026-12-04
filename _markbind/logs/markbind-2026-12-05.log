@@ -228,3 +228,68 @@ Missing reference in /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/in
 2026-12-04T17:18:42.269Z - [32minfo[39m: The website will be deployed at: https://nus-cs3281.github.io/website
 2026-12-04T17:33:06.860Z - [32minfo[39m: Website generation started at 01:33:06
 2026-12-04T17:33:06.916Z - [32minfo[39m: Building assets...
+2026-12-04T17:33:06.952Z - [32minfo[39m: Assets built
+2026-12-04T17:33:06.953Z - [32minfo[39m: Generating pages...
+2026-12-04T17:33:07.058Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/README.md
+2026-12-04T17:33:07.071Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/attendees-fragment.md
+2026-12-04T17:33:07.076Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/attendees.md
+2026-12-04T17:33:07.078Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T17:33:07.116Z - [31merror[39m: No such segment '#plan-for-second-half' in file: /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3281.md
+Missing reference in /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3282-old-fragment.md
+2026-12-04T17:33:07.119Z - [31merror[39m: No such segment '#create-beginner-issues' in file: /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3281.md
+Missing reference in /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3282-old-fragment.md
+2026-12-04T17:33:07.156Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3282.md
+2026-12-04T17:33:07.159Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3282-old-fragment.md
+2026-12-04T17:33:07.163Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/schedule/index-cs3281.md
+2026-12-04T17:33:07.165Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T17:33:07.213Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/mentors.md
+2026-12-04T17:33:07.218Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/cs3282.md
+2026-12-04T17:33:07.221Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/code-sprint.md
+2026-12-04T17:33:07.224Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/cs3281.md
+2026-12-04T17:33:07.228Z - [33mwarn[39m: You might have an invalid hash for intra-link! Ignore this warning if it was intended.'
+  /website/admin/cs3282.html#lightning-talks' found in file '/Users/damithch/Repos/nus-cs3281/cs3281-website/admin/cs3281.md'
+2026-12-04T17:33:07.228Z - [32minfo[39m: Pages built
+2026-12-04T17:33:07.312Z - [32minfo[39m: Site data built
+2026-12-04T17:33:07.312Z - [32minfo[39m: Website generation complete! Total build time: 0.526s
+2026-12-04T17:33:07.312Z - [32minfo[39m: Build success!
+2026-12-04T17:33:16.893Z - [32minfo[39m: GitHub Actions deployment initiated. Check status at: https://github.com/nus-cs3281/website/actions
+2026-12-04T17:33:16.893Z - [32minfo[39m: The website will be deployed at: https://nus-cs3281.github.io/website
+2026-12-04T17:39:47.105Z - [32minfo[39m: Website generation (lazy) started at 01:39:47
+2026-12-04T17:39:47.176Z - [32minfo[39m: Building assets...
+2026-12-04T17:39:47.224Z - [32minfo[39m: Assets built
+2026-12-04T17:39:47.224Z - [32minfo[39m: Generating landing page...
+2026-12-04T17:39:47.310Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T17:39:47.338Z - [32minfo[39m: Landing page built, other pages will be built as you navigate to them!
+2026-12-04T17:39:47.442Z - [32minfo[39m: Site data built
+2026-12-04T17:39:47.442Z - [32minfo[39m: Website generation (lazy) complete! Total build time: 0.411s
+2026-12-04T17:39:47.456Z - [32minfo[39m: Serving "/Users/damithch/Repos/nus-cs3281/cs3281-website/_site" at http://127.0.0.1:8080
+2026-12-04T17:39:47.456Z - [32minfo[39m: Press CTRL+C to stop ...
+2026-12-04T17:40:10.200Z - [32minfo[39m: [01:40:10] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T17:40:10.203Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T17:40:10.207Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T17:40:10.207Z - [32minfo[39m: 1. index
+2026-12-04T17:40:11.224Z - [32minfo[39m: Rebuilding 1 pages
+2026-12-04T17:40:11.267Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T17:40:11.277Z - [32minfo[39m: Site data built
+2026-12-04T17:40:11.277Z - [32minfo[39m: Pages rebuilt
+2026-12-04T17:40:11.277Z - [32minfo[39m: Website regeneration complete! Total build time: 0.068s
+2026-12-04T17:40:50.999Z - [32minfo[39m: [01:40:50] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T17:40:51.000Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T17:40:51.001Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T17:40:51.001Z - [32minfo[39m: 1. index
+2026-12-04T17:40:52.003Z - [32minfo[39m: Rebuilding 1 pages
+2026-12-04T17:40:52.040Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T17:40:52.047Z - [32minfo[39m: Site data built
+2026-12-04T17:40:52.047Z - [32minfo[39m: Pages rebuilt
+2026-12-04T17:40:52.047Z - [32minfo[39m: Website regeneration complete! Total build time: 0.045s
+2026-12-04T17:44:05.896Z - [32minfo[39m: [01:44:05] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T17:44:05.899Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T17:44:05.900Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T17:44:05.900Z - [32minfo[39m: 1. index
+2026-12-04T17:44:06.905Z - [32minfo[39m: Rebuilding 1 pages
+2026-12-04T17:44:06.981Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T17:44:06.991Z - [32minfo[39m: Site data built
+2026-12-04T17:44:06.991Z - [32minfo[39m: Pages rebuilt
+2026-12-04T17:44:06.991Z - [32minfo[39m: Website regeneration complete! Total build time: 0.089s
+2026-12-04T17:44:20.749Z - [32minfo[39m: Website generation started at 01:44:20
+2026-12-04T17:44:20.814Z - [32minfo[39m: Building assets...
