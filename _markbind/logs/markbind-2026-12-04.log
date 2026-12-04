@@ -1,0 +1,101 @@
+2026-12-04T15:26:39.974Z - [32minfo[39m: Website generation (lazy) started at 23:26:39
+2026-12-04T15:26:40.040Z - [32minfo[39m: Building assets...
+2026-12-04T15:26:40.090Z - [32minfo[39m: Assets built
+2026-12-04T15:26:40.091Z - [32minfo[39m: Generating landing page...
+2026-12-04T15:26:40.164Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T15:26:40.185Z - [32minfo[39m: Landing page built, other pages will be built as you navigate to them!
+2026-12-04T15:26:40.263Z - [32minfo[39m: Site data built
+2026-12-04T15:26:40.263Z - [32minfo[39m: Website generation (lazy) complete! Total build time: 0.405s
+2026-12-04T15:26:40.274Z - [32minfo[39m: Serving "/Users/damithch/Repos/nus-cs3281/cs3281-website/_site" at http://127.0.0.1:8080
+2026-12-04T15:26:40.274Z - [32minfo[39m: Press CTRL+C to stop ...
+2026-12-04T15:32:16.215Z - [32minfo[39m: [23:32:16] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T15:32:16.222Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T15:32:16.227Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T15:32:16.227Z - [32minfo[39m: 1. index
+2026-12-04T15:32:17.248Z - [32minfo[39m: Rebuilding 1 pages
+2026-12-04T15:32:17.308Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T15:32:17.318Z - [32minfo[39m: Site data built
+2026-12-04T15:32:17.318Z - [32minfo[39m: Pages rebuilt
+2026-12-04T15:32:17.318Z - [32minfo[39m: Website regeneration complete! Total build time: 0.084s
+2026-12-04T15:37:21.494Z - [32minfo[39m: [23:37:21] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T15:37:21.496Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T15:37:21.497Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T15:37:21.497Z - [32minfo[39m: 1. index
+2026-12-04T15:37:22.512Z - [32minfo[39m: Rebuilding 1 pages
+2026-12-04T15:37:22.556Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T15:37:22.568Z - [32minfo[39m: Site data built
+2026-12-04T15:37:22.568Z - [32minfo[39m: Pages rebuilt
+2026-12-04T15:37:22.568Z - [32minfo[39m: Website regeneration complete! Total build time: 0.068s
+2026-12-04T15:39:18.372Z - [32minfo[39m: [23:39:18] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T15:39:18.374Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T15:39:18.375Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T15:39:18.375Z - [32minfo[39m: 1. index
+2026-12-04T15:39:19.394Z - [32minfo[39m: Rebuilding 1 pages
+2026-12-04T15:39:19.440Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T15:39:19.450Z - [33mwarn[39m: You might have an invalid intra-link! Ignore this warning if it was intended.
+'/website/images/Students-2026.png' found in file '/Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md'
+2026-12-04T15:39:19.452Z - [32minfo[39m: Site data built
+2026-12-04T15:39:19.452Z - [32minfo[39m: Pages rebuilt
+2026-12-04T15:39:19.452Z - [32minfo[39m: Website regeneration complete! Total build time: 0.073s
+2026-12-04T15:41:30.689Z - [32minfo[39m: [23:41:30] Reload for file add: /Users/damithch/Repos/nus-cs3281/cs3281-website/Students-2026.png
+2026-12-04T15:41:30.693Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T15:41:30.693Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T15:41:30.693Z - [32minfo[39m: 1. index
+2026-12-04T15:41:31.737Z - [32minfo[39m: Assets built
+2026-12-04T15:41:52.956Z - [32minfo[39m: [23:41:52] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T15:41:52.957Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T15:41:52.958Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T15:41:52.958Z - [32minfo[39m: 1. index
+2026-12-04T15:41:53.976Z - [32minfo[39m: Rebuilding 1 pages
+2026-12-04T15:41:54.008Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T15:41:54.015Z - [33mwarn[39m: You might have an invalid intra-link! Ignore this warning if it was intended.
+'/website/images/Students-2026.png' found in file '/Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md'
+2026-12-04T15:41:54.015Z - [32minfo[39m: Site data built
+2026-12-04T15:41:54.015Z - [32minfo[39m: Pages rebuilt
+2026-12-04T15:41:54.015Z - [32minfo[39m: Website regeneration complete! Total build time: 0.056s
+2026-12-04T15:42:13.619Z - [32minfo[39m: [23:42:13] Reload for file deletion: /Users/damithch/Repos/nus-cs3281/cs3281-website/Students-2026.png
+2026-12-04T15:42:13.620Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T15:42:13.621Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T15:42:13.621Z - [32minfo[39m: 1. index
+2026-12-04T15:42:13.632Z - [32minfo[39m: [23:42:13] Reload for file add: /Users/damithch/Repos/nus-cs3281/cs3281-website/images/Students-2026.png
+2026-12-04T15:42:13.632Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T15:42:13.632Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T15:42:13.632Z - [32minfo[39m: 1. index
+2026-12-04T15:42:14.634Z - [34mdebug[39m: Assets removed
+2026-12-04T15:42:14.640Z - [32minfo[39m: Assets built
+2026-12-04T15:42:18.260Z - [32minfo[39m: [23:42:18] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T15:42:18.260Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T15:42:18.261Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T15:42:18.261Z - [32minfo[39m: 1. index
+2026-12-04T15:42:19.264Z - [32minfo[39m: Rebuilding 1 pages
+2026-12-04T15:42:19.305Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T15:42:19.310Z - [32minfo[39m: Site data built
+2026-12-04T15:42:19.310Z - [32minfo[39m: Pages rebuilt
+2026-12-04T15:42:19.310Z - [32minfo[39m: Website regeneration complete! Total build time: 0.048s
+2026-12-04T15:48:47.272Z - [32minfo[39m: [23:48:47] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T15:48:47.274Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T15:48:47.275Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T15:48:47.275Z - [32minfo[39m: 1. index
+2026-12-04T15:48:48.302Z - [32minfo[39m: Rebuilding 1 pages
+2026-12-04T15:48:48.339Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T15:48:48.351Z - [32minfo[39m: Site data built
+2026-12-04T15:48:48.351Z - [32minfo[39m: Pages rebuilt
+2026-12-04T15:48:48.351Z - [32minfo[39m: Website regeneration complete! Total build time: 0.072s
+2026-12-04T15:48:59.188Z - [32minfo[39m: [23:48:59] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T15:48:59.194Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T15:48:59.196Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T15:48:59.197Z - [32minfo[39m: 1. index
+2026-12-04T15:49:00.203Z - [32minfo[39m: Rebuilding 1 pages
+2026-12-04T15:49:00.245Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T15:49:00.250Z - [32minfo[39m: Site data built
+2026-12-04T15:49:00.250Z - [32minfo[39m: Pages rebuilt
+2026-12-04T15:49:00.251Z - [32minfo[39m: Website regeneration complete! Total build time: 0.05s
+2026-12-04T15:49:21.042Z - [32minfo[39m: [23:49:21] Reload for file change: /Users/damithch/Repos/nus-cs3281/cs3281-website/admin/callForApplications.md
+2026-12-04T15:49:21.043Z - [32minfo[39m: Synchronizing opened pages list before reload
+2026-12-04T15:49:21.044Z - [32minfo[39m: Current opened pages, from most-to-least recent:
+2026-12-04T15:49:21.044Z - [32minfo[39m: 1. index
+2026-12-04T15:49:22.047Z - [32minfo[39m: Rebuilding 1 pages
+2026-12-04T15:49:22.093Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs3281/cs3281-website/index.md
+2026-12-04T15:49:22.110Z - [32minfo[39m: Site data built
+2026-12-04T15:49:22.110Z - [32minfo[39m: Pages rebuilt
+2026-12-04T15:49:22.110Z - [32minfo[39m: Website regeneration complete! Total build time: 0.064s
