@@ -3,8 +3,7 @@
     <div class="nav-component slim-scroll">
       <site-nav>
 * [Course Info]({{baseUrl}}/admin/{{ course_code }}.html)
-* [Schedule]({{baseUrl}}/schedule/index-{{ course_code }}.html)
-* [Projects/Mentors]({{baseUrl}}/admin/mentors.html){% if not is_pre_sem %}
+* [Schedule]({{baseUrl}}/schedule/index-{{ course_code }}.html){% if not is_pre_sem %}
 * Students :expanded:
   * [CS3281]({{ students_site }}/index.html)
   * [CS3282]({{ students_site }}/cs3282-index.html)

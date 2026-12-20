@@ -40,6 +40,11 @@ The schedule for future weeks is tentative, given as a reference only. The prof 
 -->
 <!-- ----------------------------------------------------------------------------------- -->
 
+<box type="important" icon=":fas-exclamation-triangle:" light>
+
+The schedule is not available yet.
+</box>
+<!--
 ## Week 1 [{{ weeks[1].day }}]
 
 #### Todo
@@ -47,7 +52,6 @@ The schedule for future weeks is tentative, given as a reference only. The prof 
 * {{ icon_todo }} Add your info to the repo [nus-cs3281/{{ year }}](https://nus-cs3281.github.io/{{ year }}/instructions.html) [:alarm_clock: Deadline: Friday]. You will be given write permission to the repo by Monday.<br>
   **The photo should be similar to a passport photo** (i.e., bust, front facing, face visible, no mask), as the purpose is to help recognize you.
 * {{ icon_todo }} Set up the dev environment of your project in your Computer. Follow instructions provided by the project for new contributors.
-* {{ icon_todo }} Fill up the 'CS3281&2 2026 -- AI Tools' GDoc. The link will be sent to you close to Monday.
 
 
 #### Monday
@@ -74,7 +78,7 @@ As you learn the codebase, investigate issues, learn related tools etc., try to 
 Reasons: It increases the visibility of your work. Those records can be useful references to you and others.
 
 </box>
-<!--
+
 #### Saturday (Code Sprint)
 
 * The code sprint is an opportunity for you to spend an extended amount of time on the project so that you get a solid start to the coding activities. Some project mentors may be available during this time for you to discuss project related matters with them.
@@ -94,10 +98,7 @@ Reasons: It increases the visibility of your work. Those records can be useful r
  -->
 
 <!-- ----------------------------------------------------------------------------------- -->
-<box type="important" icon=":fas-exclamation-triangle:" light>
 
-The schedule for the remaining weeks will be added in due course.
-</box>
 
 <!--
 ## Week 2 [{{ weeks[2].day }}]
