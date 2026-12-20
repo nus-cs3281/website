@@ -19,6 +19,16 @@
             "date": 1796400391452,
             "name": "_markbind/logs/markbind-2026-12-05.log",
             "hash": "4961c9e8df445529834cd7d07381555db556a5b9222d44954da09de6a7dc1bf1"
+        },
+        {
+            "date": 1797759011529,
+            "name": "_markbind/logs/markbind-2026-12-20.log",
+            "hash": "075b5fb32db06113c2b12a8deb9dc6e3e013a42582da8602dc43ac6e56f135bd"
+        },
+        {
+            "date": 1797782436320,
+            "name": "_markbind/logs/markbind-2026-12-21.log",
+            "hash": "c10079746a845abcbbc6856d1175b5caaa545fe763232526686a29d074746bf6"
         }
     ],
     "hashType": "sha256"

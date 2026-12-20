@@ -63,15 +63,12 @@
       "title": "CS3281 Course Info",
       "headings": {
         "cs3281-thematic-systems-projects-i": "CS3281 : Thematic Systems Projects I",
+        "overview": "Overview",
         "lectures": "Lectures",
-        "projects": "Projects",
-        "stage-1-learning": "Stage 1: Learning",
-        "stage-2-contributing": "Stage 2: Contributing",
-        "stage-3-managing": "Stage 3: Managing",
-        "stage-4-after-the-semester-is-over": "Stage 4: After the semester is over",
-        "team-structure": "Team structure",
+        "p-primary-project": "[P] Primary Project",
+        "l-lightning-talks": "[L] Lightning Talks",
+        "m-mini-projects": "[M] Mini Projects",
         "grading": "Grading",
-        "expertise-areas": "Expertise Areas",
         "pre-course-preparations": "Pre-Course Preparations"
       },
       "headingKeywords": {}
@@ -125,8 +122,7 @@
       "src": "schedule/index-cs3281.md",
       "title": "CS3281 Schedule",
       "headings": {
-        "cs3281-schedule": "CS3281 Schedule",
-        "week-1-12th-jan": "Week 1 [12th Jan]"
+        "cs3281-schedule": "CS3281 Schedule"
       },
       "headingKeywords": {}
     },
